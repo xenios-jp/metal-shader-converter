@@ -1,8 +1,9 @@
 # Metal Shader Converter Integration
 
-This directory contains integration for Apple's Metal Shader Converter, which is used to convert DXIL bytecode to Metal shaders for Xbox 360 game shader translation. The dynamic library and headers are copied from the Apple installer so we can build out of the box on macOS.
+This directory contains integration for Apple's Metal Shader Converter, which is used to convert DXIL bytecode to Metal shaders for Xbox 360 game shader translation in [Xenia](https://github.com/xenia-project/xenia). The dynamic library and headers are copied from the Apple installer so we can build out of the box on macOS.
 
 ## Installation
+
 
 1. Install Metal Shader Converter from Apple Developer:
    https://developer.apple.com/metal/shader-converter/
